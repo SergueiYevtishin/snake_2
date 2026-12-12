@@ -1,0 +1,9 @@
+# ninja log v7
+715	4129	8184577282531181	CMakeFiles/snake_cpp.dir/main.cpp.obj	1e3262a7e2b893bd
+220	3843	8186283507109118	CMakeFiles/snake_cpp.dir/src/snake.cpp.obj	26459a85f2d9e022
+25	218	8186283505166731	snake_cpp_autogen/timestamp	947a1bbf26da8d9c
+25	218	8186283505166731	snake_cpp_autogen/mocs_compilation.cpp	947a1bbf26da8d9c
+25	218	8186283505166731	C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/timestamp	947a1bbf26da8d9c
+25	218	8186283505166731	C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/mocs_compilation.cpp	947a1bbf26da8d9c
+708	4124	8184577282461209	CMakeFiles/snake_cpp.dir/snake_cpp_autogen/mocs_compilation.cpp.obj	b1fad91cbe92f22
+3844	4346	8186283543356209	snake_cpp.exe	e62d3af58f6b968c

@@ -1,0 +1,8 @@
+{
+  "cmake.debugConfig": {
+    "cwd": "${workspaceFolder}/build",
+    "environment": [
+      { "name": "PATH", "value": "C:\\msys64\\ucrt64\\bin;${env:PATH}" }
+    ]
+  }
+}

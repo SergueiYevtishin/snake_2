@@ -1,0 +1,5 @@
+C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp.dir
+C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/edit_cache.dir
+C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/rebuild_cache.dir
+C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp_autogen_timestamp_deps.dir
+C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp_autogen.dir

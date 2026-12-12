@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/include\" -isystem C:/msys64/ucrt64/include/QtWidgets -isystem C:/msys64/ucrt64/include/QtGui -isystem C:/msys64/ucrt64/include/QtCore -isystem C:/msys64/ucrt64/share/qt5/mkspecs/win32-g++ -g -o CMakeFiles\\snake_cpp.dir\\snake_cpp_autogen\\mocs_compilation.cpp.obj -c \"C:\\Users\\asus\\Documents\\SKILLBOX\\C++_ROBOTECH\\graduation assignment\\snake_2_0\\build\\snake_cpp_autogen\\mocs_compilation.cpp\"",
+  "file": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/mocs_compilation.cpp",
+  "output": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp.dir/snake_cpp_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/include\" -isystem C:/msys64/ucrt64/include/QtWidgets -isystem C:/msys64/ucrt64/include/QtGui -isystem C:/msys64/ucrt64/include/QtCore -isystem C:/msys64/ucrt64/share/qt5/mkspecs/win32-g++ -g -o CMakeFiles\\snake_cpp.dir\\main.cpp.obj -c \"C:\\Users\\asus\\Documents\\SKILLBOX\\C++_ROBOTECH\\graduation assignment\\snake_2_0\\main.cpp\"",
+  "file": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/main.cpp",
+  "output": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/snake_cpp_autogen/include\" -isystem C:/msys64/ucrt64/include/QtWidgets -isystem C:/msys64/ucrt64/include/QtGui -isystem C:/msys64/ucrt64/include/QtCore -isystem C:/msys64/ucrt64/share/qt5/mkspecs/win32-g++ -g -o CMakeFiles\\snake_cpp.dir\\src\\snake.cpp.obj -c \"C:\\Users\\asus\\Documents\\SKILLBOX\\C++_ROBOTECH\\graduation assignment\\snake_2_0\\src\\snake.cpp\"",
+  "file": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/src/snake.cpp",
+  "output": "C:/Users/asus/Documents/SKILLBOX/C++_ROBOTECH/graduation assignment/snake_2_0/build/CMakeFiles/snake_cpp.dir/src/snake.cpp.obj"
+}
+]
